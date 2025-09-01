@@ -1,0 +1,140 @@
+
+body {
+  background: #111 !important;
+  color: #f5f5f5;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(120deg, #000 60%, #222 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+/* Add margin above hero photo */
+.hero .img-fluid {
+  margin-top: 2rem;
+}
+.hero h1 span {
+  color: #ffc107;
+}
+.hero p span {
+  color: #00e6e6;
+}
+
+/* Card Styles */
+.card {
+  background: #181818;
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 4px 24px 0 rgba(0,0,0,0.2);
+  color: #f5f5f5;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 32px 0 rgba(0,0,0,0.3);
+}
+.card-title {
+  color: #ffc107;
+}
+.card-text {
+  color: #bdbdbd;
+}
+
+/* Section Headings */
+h2.fw-bold {
+  color: #ffc107;
+  letter-spacing: 1px;
+}
+
+/* Navbar */
+.navbar {
+  background: #000 !important;
+  box-shadow: 0 2px 8px 0 rgba(0,0,0,0.3);
+}
+.navbar-brand, .nav-link {
+  color: #ffc107 !important;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+.nav-link.active, .nav-link:focus, .nav-link:hover {
+  color: #fff !important;
+}
+
+/* Buttons */
+.btn-warning {
+  background: linear-gradient(90deg, #ffc107 60%, #ff9800 100%);
+  border: none;
+  color: #222;
+  font-weight: 600;
+  box-shadow: 0 2px 8px 0 rgba(255,193,7,0.2);
+  transition: background 0.2s, color 0.2s;
+}
+.btn-warning:hover {
+  background: linear-gradient(90deg, #ff9800 60%, #ffc107 100%);
+  color: #fff;
+}
+
+/* Footer */
+footer.bg-primary {
+  background: #181818 !important;
+  color: #ffc107 !important;
+  border-top: 2px solid #ffc107;
+}
+
+/* Carousel */
+.carousel-inner img {
+  height: 500px;
+  object-fit: cover; /* keeps aspect ratio without stretching */
+  border-radius: 1rem;
+  box-shadow: 0 4px 24px 0 rgba(0,0,0,0.3);
+}
+.carousel-caption {
+  background: rgba(0,0,0,0.7);
+  border-radius: 0.5rem;
+  padding: 1rem 2rem;
+}
+
+/* Section backgrounds */
+section.bg-primary {
+  background: #181818 !important;
+}
+section.bg-light {
+  background: #222 !important;
+  color: #f5f5f5;
+}
+
+/* About Section */
+#about {
+  background: #111;
+  color: #f5f5f5;
+}
+
+/* Contact Section */
+#contact {
+  background: #181818;
+  color: #f5f5f5;
+}
+
+/* Links */
+a, a:visited {
+  color: #00e6e6;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: #ffc107;
+  text-decoration: underline;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+
